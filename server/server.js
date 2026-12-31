@@ -682,7 +682,7 @@ if (fs.existsSync(distPath)) {
   });
 }
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`[ExamSutra] Server running smoothly at http://localhost:${PORT}`);
   console.log(`[ExamSutra] Universities Loaded: ${UNIVERSITY_PATTERNS.map((u) => u.shortName).join(', ')}`);
   console.log(`[ExamSutra] Gemini Developer API Status: ${isGeminiConfigured() ? 'CONFIGURED & READY' : 'OFFLINE (Blueprint Fallback Active)'}`);
