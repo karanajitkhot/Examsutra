@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background-color: #F5F0E6;
+  color: #29332F;
+}
+
+h1, h2, h3, .font-editorial {
+  font-family: 'Fraunces', Georgia, serif;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+/* Academic Paper Ruling and Margins */
+.paper-ruled {
+  background-size: 100% 28px;
+  background-image: linear-gradient(to bottom, transparent 27px, rgba(41, 51, 47, 0.06) 28px);
+  line-height: 28px;
+}
+
+.paper-grid {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(41, 51, 47, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(41, 51, 47, 0.04) 1px, transparent 1px);
+}
+
+/* Subtle paper texture overlay */
+.paper-grain {
+  background-color: #F5F0E6;
+  background-image: radial-gradient(rgba(49, 84, 71, 0.03) 1px, transparent 0);
+  background-size: 8px 8px;
+}
+
+/* Editorial Stamps and Marginalia */
+.editorial-stamp {
+  border: 1.5px solid #BE684D;
+  color: #BE684D;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-family: 'JetBrains Mono', monospace;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  transform: rotate(-0.5deg);
+}
+
+.editorial-stamp-forest {
+  border: 1.5px solid #315447;
+  color: #315447;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-family: 'JetBrains Mono', monospace;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Highlighter effect */
+.highlight-mustard {
+  background: linear-gradient(104deg, rgba(213, 166, 78, 0) 0.9%, rgba(213, 166, 78, 0.28) 2.4%, rgba(213, 166, 78, 0.35) 5.8%, rgba(213, 166, 78, 0.15) 93%, rgba(213, 166, 78, 0.02) 98%);
+  padding: 1px 4px;
+  border-radius: 2px;
+}
+
+.highlight-terracotta {
+  background: linear-gradient(104deg, rgba(190, 104, 77, 0) 0.9%, rgba(190, 104, 77, 0.22) 2.4%, rgba(190, 104, 77, 0.28) 5.8%, rgba(190, 104, 77, 0.12) 93%, rgba(190, 104, 77, 0.02) 98%);
+  padding: 1px 4px;
+  border-radius: 2px;
+}
+
+.highlight-sage {
+  background: linear-gradient(104deg, rgba(223, 230, 217, 0) 0.9%, rgba(223, 230, 217, 0.5) 2.4%, rgba(223, 230, 217, 0.6) 5.8%, rgba(223, 230, 217, 0.4) 93%, rgba(223, 230, 217, 0.05) 98%);
+  padding: 1px 4px;
+  border-radius: 2px;
+}
+
+/* Custom editorial scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EFE8DA;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD8C3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #315447;
+}
+
+/* Clean Print Format for Physical Study */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .paper-card {
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+    page-break-inside: avoid;
+  }
+}
+
