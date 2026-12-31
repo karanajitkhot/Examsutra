@@ -1,4 +1,9 @@
-const API_BASE = '/api';
+const rawApiBase = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '');
+const API_BASE = rawApiBase
+  ? rawApiBase.endsWith('/api')
+    ? rawApiBase
+    : `${rawApiBase}/api`
+  : '/api';
 
 /**
  * Check backend connection and feature configuration
